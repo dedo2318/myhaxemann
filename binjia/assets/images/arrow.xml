@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-16"?>
+<TextureAtlas imagePath="arrow.png">
+	<!-- Created with Adobe Flash CS6 version 12.0.0.481 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="arrow0000" x="0" y="0" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="104"/>
+	<SubTexture name="arrow0001" x="56" y="0" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="104"/>
+	<SubTexture name="arrow0002" x="0" y="57" width="56" height="57" frameX="0" frameY="-21" frameWidth="56" frameHeight="104"/>
+	<SubTexture name="arrow0003" x="56" y="57" width="56" height="57" frameX="0" frameY="-21" frameWidth="56" frameHeight="104"/>
+	<SubTexture name="arrow0004" x="0" y="114" width="56" height="57" frameX="0" frameY="-47" frameWidth="56" frameHeight="104"/>
+	<SubTexture name="arrow0005" x="56" y="114" width="56" height="57" frameX="0" frameY="-47" frameWidth="56" frameHeight="104"/>
+</TextureAtlas>

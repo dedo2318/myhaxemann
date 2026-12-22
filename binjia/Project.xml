@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<meta title="bong bin he call jia hot stuff" package="com.cdgoop.bongbinhecalljiahotstuff" version="1.0.0" company="CDGOOP" />
+
+	<app main="Main" file="bongbinhecalljiahotstuff" path="export" />
+
+	<window background="#000000" fps="60" />
+	<window width="800" height="480" unless="mobile" />
+	<window orientation="landscape" vsync="false" antialiasing="0" if="cpp" />
+
+	<source path="source" />
+	<haxelib name="openfl" />
+	<haxelib name="flixel" />
+
+	<icon path="assets/openfl.svg" />
+	<assets path="assets/images"/>
+	<assets path="assets/data"/>
+	<assets path="assets/music"/>
+	<assets path="assets/sounds"/>
+	<assets path="assets/fonts"/>
+
+</project>

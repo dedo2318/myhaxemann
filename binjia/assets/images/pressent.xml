@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-16"?>
+<TextureAtlas imagePath="pressent.png">
+	<!-- Created with Adobe Flash CS6 version 12.0.0.481 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="enter0000" x="0" y="0" width="563" height="58"/>
+	<SubTexture name="enter0001" x="563" y="0" width="563" height="58"/>
+	<SubTexture name="enter0002" x="1126" y="0" width="563" height="58"/>
+	<SubTexture name="enter0003" x="0" y="58" width="563" height="58"/>
+	<SubTexture name="enter0004" x="563" y="58" width="563" height="58"/>
+	<SubTexture name="enter0005" x="1126" y="58" width="563" height="58"/>
+	<SubTexture name="enter0006" x="0" y="116" width="563" height="58"/>
+	<SubTexture name="enter0007" x="563" y="116" width="563" height="58"/>
+	<SubTexture name="enter0008" x="1126" y="116" width="563" height="58"/>
+	<SubTexture name="enter0009" x="0" y="174" width="563" height="58"/>
+	<SubTexture name="enter0010" x="563" y="174" width="563" height="58"/>
+	<SubTexture name="enter0011" x="1126" y="174" width="563" height="58"/>
+	<SubTexture name="enter0012" x="0" y="232" width="563" height="58"/>
+	<SubTexture name="enter0013" x="563" y="232" width="563" height="58"/>
+	<SubTexture name="enter0014" x="1126" y="232" width="563" height="58"/>
+	<SubTexture name="enter0015" x="0" y="290" width="563" height="58"/>
+	<SubTexture name="enter0016" x="563" y="290" width="563" height="58"/>
+	<SubTexture name="enter0017" x="1126" y="290" width="563" height="58"/>
+	<SubTexture name="enter0018" x="0" y="348" width="563" height="58"/>
+	<SubTexture name="enter0019" x="563" y="348" width="563" height="58"/>
+	<SubTexture name="enter0020" x="1126" y="348" width="563" height="58"/>
+	<SubTexture name="enter0021" x="0" y="406" width="563" height="58"/>
+	<SubTexture name="enter0022" x="563" y="406" width="563" height="58"/>
+	<SubTexture name="enter0023" x="1126" y="406" width="563" height="58"/>
+	<SubTexture name="enter0024" x="0" y="464" width="563" height="58"/>
+	<SubTexture name="enter0025" x="563" y="464" width="563" height="58"/>
+	<SubTexture name="enter0026" x="1126" y="464" width="563" height="58"/>
+	<SubTexture name="enter0027" x="0" y="522" width="563" height="58"/>
+	<SubTexture name="enter0028" x="563" y="522" width="563" height="58"/>
+	<SubTexture name="enter0029" x="1126" y="522" width="563" height="58"/>
+	<SubTexture name="enter0030" x="0" y="580" width="563" height="58"/>
+	<SubTexture name="enter0031" x="563" y="580" width="563" height="58"/>
+	<SubTexture name="enter0032" x="1126" y="580" width="563" height="58"/>
+	<SubTexture name="enter0033" x="0" y="638" width="563" height="58"/>
+	<SubTexture name="enter0034" x="563" y="638" width="563" height="58"/>
+	<SubTexture name="enter0035" x="1126" y="638" width="563" height="58"/>
+	<SubTexture name="enter0036" x="0" y="696" width="563" height="58"/>
+	<SubTexture name="enter0037" x="563" y="696" width="563" height="58"/>
+	<SubTexture name="enter0038" x="1126" y="696" width="563" height="58"/>
+	<SubTexture name="enter0039" x="0" y="754" width="563" height="58"/>
+	<SubTexture name="enter0040" x="563" y="754" width="563" height="58"/>
+	<SubTexture name="enter0041" x="1126" y="754" width="563" height="58"/>
+	<SubTexture name="enter0042" x="0" y="812" width="563" height="58"/>
+	<SubTexture name="enter0043" x="563" y="812" width="563" height="58"/>
+	<SubTexture name="enter0044" x="1126" y="812" width="563" height="58"/>
+	<SubTexture name="enter0045" x="0" y="870" width="563" height="58"/>
+	<SubTexture name="enter0046" x="563" y="870" width="563" height="58"/>
+</TextureAtlas>
