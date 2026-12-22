@@ -40,7 +40,7 @@ class MainMenuState extends FlxState
 		var title = new flixel.text.FlxText(28, 28, 0, "Seongbin Love Jia????", 64);
 		add(title);
 		
-		//press enter start slap her ass do u understand bin?
+		//press enter ye
 		var ent = new FlxSprite(169, 348);
 		ent.frames = FlxAtlasFrames.fromSparrow('assets/images/pressent.png', 'assets/images/pressent.xml');
 		ent.animation.addByPrefix('ent', 'enter', 24, true);
